@@ -1,0 +1,82 @@
+import { useContext, useState } from "react";
+import { useNavigate } from "react-router-dom";
+import Navbar from "../components/Navbar";
+import { AuthContext } from "../context/AuthContext";
+
+const Login = () => {
+  const { login } = useContext(AuthContext);
+
+  const navigate = useNavigate();
+
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+
+    const success = login(
+      email,
+      password
+    );
+
+    if (success) {
+      alert("Login successful!");
+      navigate("/");
+    } else {
+      alert("Invalid credentials");
+    }
+  };
+
+  return (
+    <>
+      <Navbar />
+
+      <section className="min-h-screen flex items-center justify-center bg-[#F8F5F0]">
+        <div className="bg-white p-8 rounded-2xl shadow w-full max-w-md">
+
+          <h1 className="text-3xl font-bold mb-6 text-center">
+            Login
+          </h1>
+
+          <form
+            onSubmit={handleSubmit}
+            className="space-y-4"
+          >
+
+            <input
+              type="email"
+              placeholder="Email"
+              value={email}
+              onChange={(e) =>
+                setEmail(e.target.value)
+              }
+              className="w-full border p-3 rounded-xl"
+              required
+            />
+
+            <input
+              type="password"
+              placeholder="Password"
+              value={password}
+              onChange={(e) =>
+                setPassword(e.target.value)
+              }
+              className="w-full border p-3 rounded-xl"
+              required
+            />
+
+            <button
+              className="w-full bg-black text-white p-3 rounded-xl"
+            >
+              Login
+            </button>
+
+          </form>
+
+        </div>
+      </section>
+    </>
+  );
+};
+
+export default Login;

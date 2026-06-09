@@ -13,6 +13,8 @@ import Wishlist from "./pages/Wishlist";
 import Orders from "./pages/Orders";
 import OrderSuccess from "./pages/OrderSuccess";
 import AIAssistant from "./pages/AIAssistant";
+import ProductDescriptionAI from "./pages/ProductDescriptionAI";
+import SupportAI from "./pages/SupportAI";
 
 function App() {
   return (
@@ -27,9 +29,17 @@ function App() {
         <Route path="/checkout" element={<Checkout />} />
         <Route path="*" element={<NotFound />} />
         <Route
-  path="/ai-assistant"
-  element={<AIAssistant />}
-/>
+          path="/support-ai"
+          element={<SupportAI />}
+        />
+        <Route
+          path="/ai-assistant"
+          element={<AIAssistant />}
+        />
+        <Route
+          path="/product-description-ai"
+          element={<ProductDescriptionAI />}
+        />
         <Route
           path="/wishlist"
           element={<Wishlist />}

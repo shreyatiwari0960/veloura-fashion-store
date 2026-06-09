@@ -1,14 +1,14 @@
 import { Link } from "react-router-dom";
+import { useContext } from "react";
 import {
   FaSearch,
   FaHeart,
   FaShoppingBag,
 } from "react-icons/fa";
 
-import { useContext } from "react";
 import { CartContext } from "../context/CartContext";
-import { AuthContext } from "../context/AuthContext";
 import { WishlistContext } from "../context/WishlistContext";
+import { AuthContext } from "../context/AuthContext";
 
 const Navbar = () => {
   const { cartItems } = useContext(CartContext);
@@ -16,19 +16,18 @@ const Navbar = () => {
   const { user, logout } = useContext(AuthContext);
 
   return (
-    <nav className="bg-white border-b sticky top-0 z-50">
-
+    <nav className="bg-white border-b sticky top-0 z-50 shadow-sm">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
         {/* Logo */}
         <Link to="/">
-          <h1 className="text-2xl md:text-3xl font-bold tracking-[0.3em]">
+          <h1 className="text-2xl font-bold tracking-[0.3em]">
             VELOURA
           </h1>
         </Link>
 
-        {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-6 text-sm font-medium uppercase">
+        {/* Navigation */}
+        <div className="flex items-center gap-4 text-sm font-medium uppercase">
 
           <Link
             to="/"
@@ -59,27 +58,41 @@ const Navbar = () => {
           </Link>
 
           <Link
+              to="/support-ai"
+              className="hover:text-amber-600 transition"
+          >
+              AI Support
+          </Link>
+
+          <Link
             to="/ai-assistant"
             className="hover:text-amber-600 transition"
           >
-            AI Assistant
+            AI Stylist
+          </Link>
+
+          <Link
+            to="/product-description-ai"
+            className="hover:text-amber-600 transition"
+          >
+            AI Writer
           </Link>
 
         </div>
 
-        {/* Icons */}
+        {/* Right Side */}
         <div className="flex items-center gap-5">
 
           {/* Search */}
           <Link to="/shop">
-            <FaSearch className="cursor-pointer text-lg hover:text-amber-600 transition" />
+            <FaSearch className="text-lg cursor-pointer hover:text-amber-600 transition" />
           </Link>
 
           {/* Wishlist */}
           <div className="relative">
 
             <Link to="/wishlist">
-              <FaHeart className="cursor-pointer text-lg hover:text-red-500 transition" />
+              <FaHeart className="text-lg cursor-pointer hover:text-red-500 transition" />
             </Link>
 
             {wishlistItems.length > 0 && (
@@ -94,7 +107,7 @@ const Navbar = () => {
           <div className="relative">
 
             <Link to="/cart">
-              <FaShoppingBag className="cursor-pointer text-lg hover:text-amber-600 transition" />
+              <FaShoppingBag className="text-lg cursor-pointer hover:text-amber-600 transition" />
             </Link>
 
             {cartItems.length > 0 && (
@@ -105,7 +118,7 @@ const Navbar = () => {
 
           </div>
 
-          {/* Login / User */}
+          {/* User */}
           {user ? (
             <div className="flex items-center gap-3">
 
@@ -133,7 +146,6 @@ const Navbar = () => {
         </div>
 
       </div>
-
     </nav>
   );
 };

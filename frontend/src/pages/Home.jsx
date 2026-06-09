@@ -3,6 +3,7 @@ import Hero from "../components/Hero";
 import FeaturedCollections from "../components/FeaturedCollections";
 import BestSellers from "../components/BestSellers";
 import Footer from "../components/Footer";
+import AIFeatures from "../components/AIFeatures";
 
 const Home = () => {
   return (
@@ -11,6 +12,7 @@ const Home = () => {
       <Hero />
       <FeaturedCollections />
       <BestSellers />
+      <AIFeatures />
       <Footer />
     </>
   );

@@ -1,16 +1,147 @@
-# React + Vite
+# Veloura – AI Powered Fashion E-Commerce Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Live Demo
 
-Currently, two official plugins are available:
+Paste your Vercel link here
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Example:
 
-## React Compiler
+https://veloura-fashion-store.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## GitHub Repository
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+https://github.com/shreyatiwari0960/veloura-fashion-store
+
+---
+
+## Overview
+
+Veloura is a modern AI-powered fashion e-commerce platform built using React.js and Tailwind CSS.
+
+The platform provides a complete online shopping experience including authentication, wishlist management, shopping cart, order tracking, and AI-powered fashion assistance.
+
+---
+
+## Features
+
+### E-Commerce Features
+
+- Product Catalog
+- Product Details Page
+- Shopping Cart
+- Wishlist Management
+- Checkout Process
+- Order History
+- User Authentication
+- Search Functionality
+- Responsive Design
+
+---
+
+### AI Features
+
+#### AI Fashion Stylist
+
+Provides personalized product recommendations based on:
+
+- Occasion
+- Budget
+- Style Preference
+
+#### AI Product Description Generator
+
+Generates professional product descriptions automatically.
+
+#### AI Customer Support Assistant
+
+Provides instant support regarding:
+
+- Delivery
+- Returns
+- Refunds
+- Orders
+
+---
+
+## Tech Stack
+
+### Frontend
+
+- React.js
+- React Router
+- JavaScript
+- Tailwind CSS
+- Vite
+
+### State Management
+
+- Context API
+
+### Deployment
+
+- GitHub
+- Vercel
+
+---
+
+## Screenshots
+
+### Home Page
+
+![Home](./frontend/public/screenshots/home.png)
+
+### Shop Page
+
+![Shop](./frontend/public/screenshots/shop.png)
+
+### Cart Page
+
+![Cart](./frontend/public/screenshots/cart.png)
+
+### AI Fashion Stylist
+
+![AI Stylist](./frontend/public/screenshots/ai-stylist.png)
+
+### AI Product Writer
+
+![AI Writer](./frontend/public/screenshots/ai-writer.png)
+
+### AI Customer Support
+
+![AI Support](./frontend/public/screenshots/ai-support.png)
+
+---
+
+## Installation
+
+```bash
+git clone https://github.com/shreyatiwari0960/veloura-fashion-store.git
+
+cd veloura-fashion-store/frontend
+
+npm install
+
+npm run dev
+```
+
+---
+
+## Future Enhancements
+
+- Payment Gateway Integration
+- Real AI Model Integration
+- Admin Dashboard
+- Product Analytics
+- Inventory Management
+
+---
+
+## Author
+
+Shreya Tiwari
+
+B.Tech CSE
+
+Noida Institute of Engineering and Technology
